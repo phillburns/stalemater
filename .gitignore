@@ -1,0 +1,9 @@
+# Your lists are personal data (sites and usernames). Never commit them.
+*.csv
+
+# Triage and archive outputs, listed explicitly as a reminder
+stalemater-triage.csv
+stalemater-archive-list.csv
+stalemater-keep-list.csv
+stalemater-archive-plan-*.csv
+stalemater-archive-results-*.csv
